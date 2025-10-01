@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: j_example
+  description: A software component within the KeertiPusarlaa organization, designed to provide specific functionality as part of a larger system.
+  annotations:
+    github.com/project-slug: KeertiPusarlaa/J_example
+    jira/project-key: SCRUM
+    jira/label: backstage-component:j_example
+spec:
+  type: application
+  owner: ICS
+  lifecycle: experimental
